@@ -12,7 +12,13 @@ void setup() {
 }
 
 void loop() {
+
+  unsigned long seconds = millis() / 1000;
+  Serial.print("Time since startup: ");
+  Serial.println(seconds);
+
   Serial.println("Hello from ESP32-S3!");
-  delay(1000);
+  
+  delay(2000);
 
 }
