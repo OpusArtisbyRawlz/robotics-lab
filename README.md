@@ -38,7 +38,32 @@ Each project follows:
 
 ## Current Experiment
 
-EXP-001: ESP32-S3 LED and Limit Switch Control
+
+## Current Progress
+
+### Project 01 — Embedded Electronics
+
+**Completed: ESP32-S3 USB Serial Communication**
+
+- Configured ESP32-S3 N16R8 using Arduino IDE.
+- Established USB serial communication at 115200 baud.
+- Successfully compiled and uploaded C++ firmware.
+- Verified 16 MB flash memory and 8 MB PSRAM.
+- Confirmed repeated serial communication after reset.
+
+[View working Arduino code](01-embedded-electronics/src/exp001_usb_serial_test/exp001_usb_serial_test.ino)
+
+### Next Experiment
+
+**EXP-001 — LED and Limit Switch Control**
+
+Objectives:
+- Implement digital input and output.
+- Understand pull-up resistors and GPIO logic.
+- Measure voltage using a digital multimeter.
+- Implement software debouncing.
+- Document circuit behaviour and experimental results.
+
 
 ## Hardware Platform
 
