@@ -1,5 +1,5 @@
 
-# EXP-001 — ESP32-S3 LED and Limit Switch
+# EXP-002 — ESP32-S3 LED and Limit Switch
 
 **Status:** In Progress
 
